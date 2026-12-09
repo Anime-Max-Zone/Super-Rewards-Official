@@ -3,8 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Super Rewards - Earn Money Online | Download Now</title>
-<meta name="description" content="Download Super Rewards app and start earning money online. Play games, complete tasks, and withdraw instantly to UPI & Paytm.">
+<title>Super Rewards - Earn Money Online | Task App Download</title>
+<meta name="description" content="Download Super Rewards app and start earning money online by completing simple tasks. Withdraw instantly to UPI, Amazon Pay & Google Play Gift Card.">
+<link rel="icon" type="image/png" sizes="32x32" href="https://i.ibb.co/5WjvnVPq/65784.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://i.ibb.co/5WjvnVPq/65784.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://i.ibb.co/5WjvnVPq/65784.png">
+<link rel="shortcut icon" href="https://i.ibb.co/5WjvnVPq/65784.png">
+<meta property="og:image" content="https://i.ibb.co/5WjvnVPq/65784.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
@@ -82,7 +87,6 @@ nav.scrolled{
   transition:.3s;
 }
 .nav-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(236,72,153,.6)}
-.menu-toggle{display:none;font-size:1.6rem;cursor:pointer;background:none;border:none;color:#fff}
 
 /* ================= HERO ================= */
 .hero{
@@ -336,6 +340,26 @@ section{padding:100px 6%;position:relative}
 .step h3{font-size:1.05rem;margin-bottom:8px;font-weight:700}
 .step p{font-size:.85rem;color:var(--muted)}
 
+/* ================= PAYMENT METHODS ================= */
+.pay-wrap{
+  display:flex;gap:18px;justify-content:center;flex-wrap:wrap;
+  max-width:900px;margin:0 auto;
+}
+.pay-card{
+  flex:1;min-width:200px;max-width:280px;
+  background:var(--card);border:1px solid var(--border);
+  border-radius:22px;padding:32px 20px;text-align:center;
+  backdrop-filter:blur(12px);transition:.4s;
+}
+.pay-card:hover{
+  transform:translateY(-10px);
+  border-color:rgba(34,211,238,.5);
+  box-shadow:0 20px 50px rgba(34,211,238,.18);
+}
+.pay-icon{font-size:2.2rem;margin-bottom:14px;display:block}
+.pay-card h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.pay-card p{font-size:.8rem;color:var(--muted)}
+
 /* ================= TESTIMONIALS ================= */
 .t-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
@@ -440,12 +464,12 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
 @media(max-width:900px){
   .nav-links{display:none}
   .nav-btn{display:none}
-  .menu-toggle{display:block}
   .mobile-bar{display:block}
   body{padding-bottom:80px}
   section{padding:70px 5%}
   .hero{padding-top:110px}
   .app-icon{width:120px;height:120px;border-radius:28px}
+  nav{justify-content:center}
 }
 </style>
 </head>
@@ -462,18 +486,17 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
 <!-- NAVBAR -->
 <nav id="nav">
   <div class="logo">
-    <!-- 🔴 अपना आइकॉन यहाँ लगाएँ: src="icon.png" -->
-    <img src="icon.png" alt="Super Rewards" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%22 stop-color=%22%238b5cf6%22/><stop offset=%221%22 stop-color=%22%23ec4899%22/></linearGradient></defs><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22url(%23g)%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22>S</text></svg>'">
+    <img src="https://i.ibb.co/5WjvnVPq/65784.png" alt="Super Rewards">
     <span>Super Rewards</span>
   </div>
   <div class="nav-links">
     <a href="#features">Features</a>
     <a href="#how">How to Earn</a>
+    <a href="#payments">Payments</a>
     <a href="#reviews">Reviews</a>
     <a href="#faq">FAQ</a>
   </div>
   <a href="#download" class="nav-btn">Download</a>
-  <button class="menu-toggle" onclick="document.getElementById('download').scrollIntoView({behavior:'smooth'})">☰</button>
 </nav>
 
 <!-- HERO -->
@@ -483,22 +506,20 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
   <span class="coin c3">💵</span>
   <span class="coin c4">🪙</span>
 
-  <div class="badge"><span class="dot"></span> India's #1 Earning App — 100% Free</div>
+  <div class="badge"><span class="dot"></span> India's #1 Task Earning App — 100% Free</div>
 
   <div class="icon-wrap">
     <div class="icon-glow"></div>
     <div class="ring"></div>
-    <!-- 🔴 अपना आइकॉन यहाँ लगाएँ: src="icon.png" -->
-    <img src="icon.png" alt="Super Rewards App Icon" class="app-icon"
-      onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%22 stop-color=%22%238b5cf6%22/><stop offset=%22.5%22 stop-color=%22%23ec4899%22/><stop offset=%221%22 stop-color=%22%23fbbf24%22/></linearGradient></defs><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22url(%23g)%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22>S</text></svg>'">
+    <img src="https://i.ibb.co/5WjvnVPq/65784.png" alt="Super Rewards App Icon" class="app-icon">
   </div>
 
-  <h1>Play. Earn. <span class="grad">Withdraw.</span><br>Real Money in Your Pocket.</h1>
-  <p>Complete simple tasks, play games and refer friends to earn real cash. Withdraw instantly to UPI, Paytm & Bank — no hidden charges, no waiting.</p>
+  <h1>Complete Tasks. <span class="grad">Earn Cash.</span><br>Withdraw Instantly.</h1>
+  <p>Complete simple tasks and refer friends to earn real cash. Withdraw instantly to UPI, Amazon Pay & Google Play Gift Card — no hidden charges, no waiting.</p>
 
-  <a href="https://your-download-link.com/super-rewards.apk" class="dl-btn" id="download" download>
+  <a href="https://github.com/Anime-Max-Zone/Super-Rewards-Official/releases/download/Version/SuperRewards-v1.0.1-release.apk" class="dl-btn" id="download">
     <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
-    <span>Download APK<span class="sub">FREE • 12 MB • ANDROID</span></span>
+    <span>Download APK<span class="sub">FREE • 25 MB • ANDROID</span></span>
   </a>
 
   <div class="rating">
@@ -519,19 +540,19 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
   <div class="sec-head reveal">
     <span class="sec-tag">Why Super Rewards</span>
     <h2>Everything You Need to <span class="grad">Earn More</span></h2>
-    <p>Built for speed, safety and instant payouts — here's why lakhs of users trust us daily.</p>
+    <p>A simple task-based earning app built for speed, safety and instant payouts.</p>
   </div>
 
   <div class="features-grid">
     <div class="f-card reveal">
       <div class="f-icon">⚡</div>
       <h3>Instant Withdrawal</h3>
-      <p>Get your money in under 24 hours directly to UPI, Paytm or bank account. No minimum waiting period.</p>
+      <p>Get your money in under 24 hours directly to UPI, Amazon Pay or Google Play Gift Card. No long waiting.</p>
     </div>
     <div class="f-card reveal">
-      <div class="f-icon">🎮</div>
-      <h3>Play & Earn</h3>
-      <p>Hundreds of fun games with real cash rewards. Every level you clear adds coins to your wallet.</p>
+      <div class="f-icon">📋</div>
+      <h3>Simple Daily Tasks</h3>
+      <p>Complete easy tasks like app installs, surveys, sign-ups and short offers to earn coins instantly.</p>
     </div>
     <div class="f-card reveal">
       <div class="f-icon">🔒</div>
@@ -551,7 +572,7 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
     <div class="f-card reveal">
       <div class="f-icon">📱</div>
       <h3>Light & Fast</h3>
-      <p>Only 12 MB. Works smoothly on every Android device, even with low RAM or slow internet.</p>
+      <p>Only 25 MB. Works smoothly on every Android device, even with low RAM or slow internet.</p>
     </div>
   </div>
 </section>
@@ -577,8 +598,35 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
     </div>
     <div class="step reveal">
       <div class="step-num">3</div>
-      <h3>Earn & Withdraw</h3>
-      <p>Complete tasks, play games, refer friends — and withdraw your earnings anytime.</p>
+      <h3>Complete Tasks & Earn</h3>
+      <p>Complete tasks, refer friends — then withdraw your earnings via UPI, Amazon Pay or Gift Card.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT METHODS -->
+<section id="payments">
+  <div class="sec-head reveal">
+    <span class="sec-tag">Withdrawal Options</span>
+    <h2>Get Paid Your Way with <span class="grad">Multiple Options</span></h2>
+    <p>Choose from your favourite payment methods. All withdrawals are fast and secure.</p>
+  </div>
+
+  <div class="pay-wrap">
+    <div class="pay-card reveal">
+      <span class="pay-icon">💸</span>
+      <h3>UPI</h3>
+      <p>Instant transfer to any UPI ID — GPay, PhonePe, Paytm, BHIM & more</p>
+    </div>
+    <div class="pay-card reveal">
+      <span class="pay-icon">🛒</span>
+      <h3>Amazon Pay</h3>
+      <p>Get your earnings directly in your Amazon Pay wallet balance</p>
+    </div>
+    <div class="pay-card reveal">
+      <span class="pay-icon">🎁</span>
+      <h3>Google Play Gift Card</h3>
+      <p>Redeem your earnings as a Google Play Gift Card code instantly</p>
     </div>
   </div>
 </section>
@@ -605,7 +653,7 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
         <div class="avatar">P</div>
         <div><div class="t-name">Priya Sharma</div><div class="t-loc">Mumbai</div></div>
       </div>
-      <p>"Mujhe games khelna pasand hai aur yahan se paise bhi mil jate hain. Best earning app so far!"</p>
+      <p>"Daily tasks bahut simple hain aur rewards turant milte hain. Best earning app so far!"</p>
       <div class="t-stars">★★★★★</div>
     </div>
     <div class="t-card reveal">
@@ -613,7 +661,7 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
         <div class="avatar">A</div>
         <div><div class="t-name">Amit Patel</div><div class="t-loc">Ahmedabad</div></div>
       </div>
-      <p>"Referred 8 friends and earned ₹400 in one week. Payouts are super fast and support is helpful."</p>
+      <p>"Referred 8 friends and earned ₹400 in one week. Amazon Pay pe withdraw kiya, super fast!"</p>
       <div class="t-stars">★★★★☆</div>
     </div>
   </div>
@@ -636,8 +684,8 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
       <div class="faq-a"><p>You can earn anywhere from ₹50 to ₹500 per day depending on the tasks you complete and how many friends you refer.</p></div>
     </div>
     <div class="faq-item reveal">
-      <div class="faq-q">What is the minimum withdrawal amount? <span class="plus">+</span></div>
-      <div class="faq-a"><p>The minimum withdrawal is just ₹100, and payments are processed within 24 hours to UPI, Paytm or bank account.</p></div>
+      <div class="faq-q">What payment methods are available? <span class="plus">+</span></div>
+      <div class="faq-a"><p>You can withdraw via UPI, Amazon Pay, or Google Play Gift Card. The minimum withdrawal is just ₹100 and payments are processed within 24 hours.</p></div>
     </div>
     <div class="faq-item reveal">
       <div class="faq-q">Is my data safe with Super Rewards? <span class="plus">+</span></div>
@@ -655,9 +703,9 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
   <div class="cta reveal">
     <h2>Ready to Start Earning?</h2>
     <p>Join 2,50,000+ users already earning real money with Super Rewards. Download now — it takes 30 seconds.</p>
-    <a href="https://your-download-link.com/super-rewards.apk" class="dl-btn" download>
+    <a href="https://github.com/Anime-Max-Zone/Super-Rewards-Official/releases/download/Version/SuperRewards-v1.0.1-release.apk" class="dl-btn">
       <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
-      <span>Download Now<span class="sub">FREE • 12 MB • ANDROID</span></span>
+      <span>Download Now<span class="sub">FREE • 25 MB • ANDROID</span></span>
     </a>
   </div>
 </section>
@@ -665,12 +713,13 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
 <!-- FOOTER -->
 <footer>
   <div class="f-logo">
-    <img src="icon.png" alt="Super Rewards" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%238b5cf6%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22>S</text></svg>'">
+    <img src="https://i.ibb.co/5WjvnVPq/65784.png" alt="Super Rewards">
     <span>Super Rewards</span>
   </div>
   <div class="f-links">
     <a href="#features">Features</a>
     <a href="#how">How to Earn</a>
+    <a href="#payments">Payments</a>
     <a href="#faq">FAQ</a>
     <a href="#">Privacy Policy</a>
     <a href="#">Terms & Conditions</a>
@@ -682,7 +731,7 @@ footer .copy{font-size:.78rem;color:#6b6b8f}
 
 <!-- MOBILE STICKY BAR -->
 <div class="mobile-bar">
-  <a href="https://your-download-link.com/super-rewards.apk" download>
+  <a href="https://github.com/Anime-Max-Zone/Super-Rewards-Official/releases/download/Version/SuperRewards-v1.0.1-release.apk">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
     Download Super Rewards
   </a>
